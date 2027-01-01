@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "5.1.0",
-  "apkUrl": "https://github.com/abd2lhakam/seif-call-releases/releases/download/v5.1.0/SeifCall.apk",
-  "sha256": "beabac8ded5054bd4d4ed0dad1a1f8027c23279f6eb28ebb74953367e939a32e",
-  "notes": "Seif Call v5.1.0 (Build 25)"
+  "versionCode": 22,
+  "versionName": "5.2.0",
+  "apkUrl": "https://github.com/abd2lhakam/seif-call-releases/releases/download/v5.2.0/SeifCall.apk",
+  "sha256": "d8a7c5f0c43ba56d5292514728c023b6a951812beb050ffe7f90f8083a999943",
+  "notes": "Seif Call v5.2.0 (Build 26)"
 }
